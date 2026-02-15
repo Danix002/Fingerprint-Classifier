@@ -71,4 +71,6 @@ ipython_config.py
 .pdm-python
 .pdm-build/
 
+.vscode/
+
 classificatori-impronte-digitali/Dataset-Nist
